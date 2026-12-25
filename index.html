@@ -512,6 +512,30 @@
     transition: transform 0.2s;
   }
   .resume-fab:hover { transform: translateY(-2px) scale(1.03); }
+    /* Profile Photo with Glowing Ring */
+  .avatar-wrap {
+    position: relative;
+    width: 132px;
+    height: 132px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    padding: 4px;
+    background: linear-gradient(135deg, var(--cyan), var(--violet), var(--pink));
+    box-shadow: 0 0 30px rgba(34, 211, 238, 0.45);
+    animation: floatAvatar 4s ease-in-out infinite;
+  }
+  .avatar-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid var(--bg);
+    display: block;
+  }
+  @keyframes floatAvatar {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-6px); }
+  }
 </style>
 </head>
 <body>
@@ -558,6 +582,13 @@
       <a href="#projects" class="btn btn-primary">🚀 Explore Projects</a>
       <a href="resume.pdf" download class="btn btn-glass">⬇ Download Resume</a>
       <a href="https://github.com/chiruuh9" target="_blank" rel="noopener" class="btn btn-glass">GitHub</a>
+    </div>
+        <div class="status-pill">
+      <span class="pulse-dot"></span>
+      Open to Software / Full Stack / AI Roles
+    </div>
+        <div class="avatar-wrap">
+      <img src="profile.jpg" alt="Barre Chiranjeevi" />
     </div>
   </header>
 
